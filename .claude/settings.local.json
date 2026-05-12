@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes --rename-to dashboard-ptc)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(Get-Content \"C:\\\\Users\\\\Agustina\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Agustina-DashboardPtc\\\\d97cb0c5-5c17-4cfb-9f6f-7c33ec17d994\\\\tasks\\\\bx6uz1w6o.output\" -Wait -Tail 50)",
+      "Bash(Select-String -Pattern \"EXIT|Success|Error|error|created|done|ready\")",
+      "PowerShell(npm install *)",
+      "PowerShell(New-Item *)",
+      "Bash(Get-Content \"C:\\\\Users\\\\Agustina\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Agustina-DashboardPtc\\\\d97cb0c5-5c17-4cfb-9f6f-7c33ec17d994\\\\tasks\\\\bc4ytcq0n.output\" -Wait -Tail 20)",
+      "Bash(Select-String -Pattern \"ready|error|Error|Local|compiled|warn|ENOENT|EADDRINUSE\")",
+      "PowerShell(taskkill *)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:3000/api/sheets\" -Method GET | ConvertTo-Json -Depth 5)",
+      "PowerShell(try { Invoke-WebRequest -Uri \"http://localhost:3000/api/sheets\" -Method GET -UseBasicParsing } catch { $_.Exception.Response | ForEach-Object { $reader = New-Object System.IO.StreamReader\\($_.GetResponseStream\\(\\)\\); $reader.ReadToEnd\\(\\) } })",
+      "PowerShell(Start-Sleep -Seconds 8; try { Invoke-WebRequest -Uri \"http://localhost:3000/api/sheets\" -Method GET -UseBasicParsing -TimeoutSec 35 } catch { $_.Exception.Response | ForEach-Object { $reader = New-Object System.IO.StreamReader\\($_.GetResponseStream\\(\\)\\); $reader.ReadToEnd\\(\\) } })",
+      "PowerShell(Start-Sleep -Seconds 8; try { $r = Invoke-WebRequest -Uri \"http://localhost:3000/api/sheets\" -Method GET -UseBasicParsing -TimeoutSec 20; $r.Content } catch { $_.Exception.Response | ForEach-Object { $reader = New-Object System.IO.StreamReader\\($_.GetResponseStream\\(\\)\\); $reader.ReadToEnd\\(\\) } })",
+      "Bash(npm run *)",
+      "Bash(Get-Content \"C:\\\\Users\\\\Agustina\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Agustina-DashboardPtc\\\\aad5172b-e299-434d-bc31-b3b64af2e966\\\\tasks\\\\bnnhlbuwi.output\" -Wait)",
+      "Bash(Select-String -Pattern \"Ready|ready|Local:|Error|error|EADDRINUSE|failed|Failed\")",
+      "Bash(git init *)",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
